@@ -60,3 +60,16 @@ kubectl describe replicaset.apps/replicaset-tarea4-2
 ```
 
 ![Información detallada del ReplicaSet replicaset-tarea4-2 con kubectl describe](/img/4.2.3.png)
+
+---
+
+## 4. Tolerancia a fallos (`kubectl delete pod`)
+
+Eliminamos manualmente uno de los 3 Pods (`pod/replicaset-tarea4-2-4l8p9`) y comprobamos inmediatamente que el ReplicaSet crea un nuevo Pod (`pod/replicaset-tarea4-2-wk8mk`) para mantener siempre las 3 réplicas en estado `Running`:
+
+```bash
+kubectl delete pod/replicaset-tarea4-2-4l8p9
+kubectl get all
+```
+
+![Tolerancia a fallos: eliminación de un Pod y recreación automática](/img/4.2.4.png)
