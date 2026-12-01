@@ -22,7 +22,7 @@
 | **UD1** | [1. Introducción](/UD1/1.md) | ✅ Completado |
 | **UD2** | [2. Instalación](/UD2/2.md) *(Minikube, `kubectl` y autocompletado)* | ✅ Completado |
 | **UD3** | [3. PODs](/UD3/3.md)<br>↳ [3.2. Tarea: Trabajando con Pods](/UD3/tarea3.2.md)<br>↳ [3.3. Tarea: Trabajando con un Pod multicontenedor](/UD3/tarea3.3.md) | ✅ Completado |
-| **UD4** | [4. Replica sets](/UD4/4.md) | 🚧 En progreso |
+| **UD4** | [4. Replica sets](/UD4/4.md)<br>↳ [4.2. Tarea: Trabajando con ReplicaSet](/UD4/tarea4.2.md) | ✅ Completado |
 | **UD5** | [5. Deployment](/UD5/5.md) | 📝 Pendiente |
 
 ---

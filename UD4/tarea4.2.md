@@ -102,3 +102,16 @@ kubectl port-forward replicaset.apps/replicaset-tarea4-2 8080:80
 Al abrir `http://localhost:8080`, verificamos que la web de `iesgn/test_web:latest` responde correctamente:
 
 ![Aplicación web iesgn/test_web:latest accesible en localhost:8080](/img/4.2.7.png)
+
+---
+
+## 7. Eliminación del ReplicaSet (`kubectl delete -f`)
+
+Por último, eliminamos el ReplicaSet mediante el manifiesto `tarea4.yaml` y comprobamos con `kubectl get all` que todos los Pods asociados se han borrado correctamente, dejando el *namespace* `default` limpio:
+
+```bash
+kubectl delete -f tarea4.yaml
+kubectl get all
+```
+
+![Eliminación del ReplicaSet replicaset-tarea4-2 y limpieza del clúster](/img/4.2.8.png)
