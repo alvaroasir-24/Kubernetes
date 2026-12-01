@@ -73,3 +73,16 @@ kubectl get all
 ```
 
 ![Tolerancia a fallos: eliminación de un Pod y recreación automática](/img/4.2.4.png)
+
+---
+
+## 5. Escalabilidad a 6 réplicas (`kubectl scale`)
+
+Escalamos el ReplicaSet `replicaset-tarea4-2` de 3 a 6 réplicas. Kubernetes conserva los 3 Pods en ejecución y crea 3 Pods nuevos (`cgdwh`, `nns9g` y `xcm4z`) hasta alcanzar `DESIRED: 6` y `CURRENT: 6`:
+
+```bash
+kubectl scale rs replicaset-tarea4-2 --replicas=6
+kubectl get all
+```
+
+![Escalado del ReplicaSet replicaset-tarea4-2 a 6 réplicas](/img/4.2.5.png)
