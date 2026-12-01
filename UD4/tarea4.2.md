@@ -35,3 +35,16 @@ spec:
 ```
 
 ![Fichero YAML tarea4.yaml](/img/4.2.1.png)
+
+---
+
+## 2. Creación del ReplicaSet y comprobación de los 3 Pods
+
+Aplicamos el manifiesto `tarea4.yaml` y comprobamos con `kubectl get all` que se ha creado `replicaset.apps/replicaset-tarea4-2` junto con sus 3 Pods en estado `Running` (`4l8p9`, `sztsd` y `tll8z`):
+
+```bash
+kubectl apply -f tarea4.yaml
+kubectl get all
+```
+
+![Creación del ReplicaSet replicaset-tarea4-2 y los 3 Pods en ejecución](/img/4.2.2.png)
