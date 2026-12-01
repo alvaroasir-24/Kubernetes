@@ -1,17 +1,17 @@
 apiVersion: apps/v1
 kind: ReplicaSet
 metadata:
-  name: replicaset-nginx
+  name: replicaset-tarea4.2
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
-      app: nginx
+      app: tarea4.2
   template:
     metadata:
       labels:
-        app: nginx
+        app: tarea4.2
     spec:
       containers:
-        - image: nginx
-          name: contenedor-nginx
+        - image: iesgn/test_web:latest
+          name: contenedor-tarea4.2
