@@ -86,3 +86,19 @@ kubectl get all
 ```
 
 ![Escalado del ReplicaSet replicaset-tarea4-2 a 6 réplicas](/img/4.2.5.png)
+
+---
+
+## 6. Redirección de puertos (`kubectl port-forward`) y acceso web
+
+Redirigimos el puerto local `8080` al puerto `80` del ReplicaSet `replicaset-tarea4-2` para comprobar la aplicación desplegada desde el navegador:
+
+```bash
+kubectl port-forward replicaset.apps/replicaset-tarea4-2 8080:80
+```
+
+![Redirección de puertos sobre replicaset-tarea4-2 con kubectl port-forward](/img/4.2.6.png)
+
+Al abrir `http://localhost:8080`, verificamos que la web de `iesgn/test_web:latest` responde correctamente:
+
+![Aplicación web iesgn/test_web:latest accesible en localhost:8080](/img/4.2.7.png)
