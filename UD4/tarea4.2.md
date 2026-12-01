@@ -48,3 +48,15 @@ kubectl get all
 ```
 
 ![Creación del ReplicaSet replicaset-tarea4-2 y los 3 Pods en ejecución](/img/4.2.2.png)
+
+---
+
+## 3. Información detallada del ReplicaSet
+
+Consultamos la descripción completa de `replicaset-tarea4-2`, donde se muestran el selector (`app=tarea4-2`), las 3 réplicas activas (`3 current / 3 desired`), la plantilla del contenedor (`contenedor-tarea4-2` con la imagen `iesgn/test_web:latest`) y los eventos de creación de los tres Pods:
+
+```bash
+kubectl describe replicaset.apps/replicaset-tarea4-2
+```
+
+![Información detallada del ReplicaSet replicaset-tarea4-2 con kubectl describe](/img/4.2.3.png)
