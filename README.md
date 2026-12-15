@@ -24,6 +24,7 @@
 | **UD3** | [3. PODs](/UD3/3.md)<br>↳ [3.2. Tarea: Trabajando con Pods](/UD3/tarea3.2.md)<br>↳ [3.3. Tarea: Trabajando con un Pod multicontenedor](/UD3/tarea3.3.md) |
 | **UD4** | [4. Replica sets](/UD4/4.md)<br>↳ [4.2. Tarea: Trabajando con ReplicaSet](/UD4/tarea4.2.md) |
 | **UD5** | [5. Deployment](/UD5/5.md) |
+| **UD6** | [6. Acceso a las aplicaciones: Services](/UD6/6.md) |
 
 ---
 
@@ -37,7 +38,8 @@ Kubernetes/
 ├── UD2/            # 2.md (Instalación) + contenido/ (PDFs y ODTs)
 ├── UD3/            # 3.md, tarea3.2.md, tarea3.3.md + contenido/ (PDFs y YAMLs)
 ├── UD4/            # 4.md (Replica sets) + contenido/ (PDF y YAML)
-└── UD5/            # 5.md (Deployment)
+├── UD5/            # 5.md (Deployment)
+└── UD6/            # 6.md (Services) + contenido/ (temario, YAMLs y Temperaturas.zip)
 ```
 
 ---
