@@ -25,6 +25,7 @@
 | **UD4** | [4. Replica sets](/UD4/4.md)<br>↳ [4.2. Tarea: Trabajando con ReplicaSet](/UD4/tarea4.2.md) |
 | **UD5** | [5. Deployment](/UD5/5.md)<br>↳ [5.4. Tarea: Despliegue de la aplicación GuestBook](/UD5/tarea5.4.md) |
 | **UD6** | [6. Acceso a las aplicaciones: Services](/UD6/6.md) |
+| **Anexo** | [Anexo: Despliegue de la aplicación Temperaturas](/Anexo/anexo.md) |
 
 ---
 
@@ -39,7 +40,8 @@ Kubernetes/
 ├── UD3/            # 3.md, tarea3.2.md, tarea3.3.md + contenido/ (PDFs y YAMLs)
 ├── UD4/            # 4.md (Replica sets) + contenido/ (PDF y YAML)
 ├── UD5/            # 5.md (Deployment)
-└── UD6/            # 6.md (Services) + contenido/ (temario, YAMLs y Temperaturas.zip)
+├── UD6/            # 6.md (Services) + contenido/ (temario, YAMLs y Temperaturas.zip)
+└── Anexo/          # anexo.md (Ejemplo Temperaturas) + contenido/ (PDF y YAMLs)
 ```
 
 ---
