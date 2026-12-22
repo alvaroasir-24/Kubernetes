@@ -24,20 +24,41 @@ En este anexo se recoge el ejemplo completo de despliegue de la aplicación **Te
 
 ## Despliegue paso a paso
 
+### 1. Despliegue del frontend (`frontend-deployment.yaml`)
+
+Creamos el Deployment del frontend (`3` réplicas) y comprobamos los recursos creados:
+
 ```bash
-# 1. Desplegar el frontend y su Service NodePort
-kubectl apply -f Anexo/contenido/frontend-deployment.yaml
-kubectl apply -f Anexo/contenido/frontend-srv.yaml
-
-# 2. Desplegar el backend y su Service ClusterIP
-kubectl apply -f Anexo/contenido/backend-deployment.yaml
-kubectl apply -f Anexo/contenido/backend-srv.yaml
-
-# 3. Comprobar recursos desplegados
+kubectl apply -f frontend-deployment.yaml
 kubectl get all
 ```
 
-*(Opcionalmente, si hay un Ingress Controller habilitado en Minikube, se puede aplicar también `kubectl apply -f Anexo/contenido/ingress.1.yaml`).*
+![Despliegue de temperaturas-frontend con kubectl apply](/img/anexo.1.png)
+
+### 2. Exposición del frontend con Service `NodePort` (`frontend-srv.yaml`)
+
+Creamos el Service `temperaturas-frontend` de tipo `NodePort` (que asigna el puerto externo `31950` mapeado al `3000`):
+
+```bash
+kubectl apply -f frontend-srv.yaml
+kubectl get all
+```
+
+![Creación del Service NodePort temperaturas-frontend](/img/anexo.2.png)
+
+### 3. Consulta de la IP de Minikube y acceso desde el navegador
+
+Obtenemos la IP del nodo de Minikube (`192.168.59.102`):
+
+```bash
+minikube ip
+```
+
+![Consulta de la IP de Minikube](/img/anexo.3.png)
+
+Al acceder desde el navegador a `http://192.168.59.102:31950`, la aplicación web carga correctamente (mostrando el `hostname` del Pod que atiende la petición), pero indica **"No puedo conectar con el servidor de temperaturas..."** porque todavía falta desplegar el backend y su Service `ClusterIP`:
+
+![Acceso a Temperaturas en 192.168.59.102:31950 sin backend](/img/anexo.4.png)
 
 ---
 
