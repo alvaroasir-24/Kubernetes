@@ -60,6 +60,28 @@ Al acceder desde el navegador a `http://192.168.59.102:31950`, la aplicación we
 
 ![Acceso a Temperaturas en 192.168.59.102:31950 sin backend](/img/anexo.4.png)
 
+### 4. Despliegue del backend (`backend-deployment.yaml`)
+
+Desplegamos el Deployment `temperaturas-backend` (`1` réplica) y comprobamos su estado:
+
+```bash
+kubectl apply -f backend-deployment.yaml
+kubectl get all
+```
+
+![Despliegue de temperaturas-backend con kubectl apply](/img/anexo.5.png)
+
+### 5. Exposición interna del backend con Service `ClusterIP` (`backend-srv.yaml`)
+
+Creamos el Service interno `temperaturas-backend` (`ClusterIP`, puerto `5000/TCP`) para que los Pods del frontend puedan resolverlo y comunicarse con él:
+
+```bash
+kubectl apply -f backend-srv.yaml
+kubectl get all
+```
+
+![Creación del Service ClusterIP temperaturas-backend](/img/anexo.6.png)
+
 ---
 
 ## Contenido en `Anexo/contenido/`
